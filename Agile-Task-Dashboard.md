@@ -1,1 +1,1 @@
-https://java-airlines.atlassian.net/wiki/spaces/OQYIQ/pages
+https://java-airlines.atlassian.net/jira/software/projects/SCRUM/pages
